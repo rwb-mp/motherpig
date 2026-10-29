@@ -940,21 +940,21 @@ const schedule = [
   {
   id: 'aug28',
   date: 'August 28',
-  opp: 'at Milwwukee',
+  opp: 'at Milwaukee',
   score: 'L 6-1',
   recap: `Cody Bradford (0-2, 3.05) vs. Logan Henderson (8-2, 2.60). The Rangers had 3 baserunners. Jansen solo homered in the 3rd. Foscue hit an infield single and Freeman walked in the 8th--giving Texas their only RISP--but Jansen grounded softly to 2nd to end the inning. Texas pitchers gave up 14 hits and 4 walks. Bradford's line was 5-2/3 innings, 3 runs on 9 hits and 2 walks. Alexander retired the only hitter he faced. Silseth and Macko--acquired in the Josh Smith trade--gave up 3 runs on 5 hits and 2 walks in their combined 2 innings. Record: 66-69.`
   },
   {
   id: 'aug29',
   date: 'August 29',
-  opp: 'at Milwwukee',
+  opp: 'at Milwaukee',
   score: 'L 5-3',
   recap: `Cal Quantrill (6-4, 2.90) vs. Shane Drohan (6-5, 3.84). The Rangers outhit the Brewers 8 to 7, but Texas was 1-for-4 with RISP while Milwaukee went 3-for-7. Quantrill logged a quality start allowing 3 runs over 6 innings on 4 hits and no walks with 8 K's. Two 1st-inning solo HRs by the Brewers gave them the early 2-0 lead. Milwaukee added another run in the 2nd, and then Quantrill retired 14 in a row. Freeman hit a solo HR in the 5th--the 1st of the season--to cut the deficit to 3-1. Gray allowed 2 runs--only 1 earned--on 3 hits and a Duran infield error in the 7th. Nimmo homered 426 feet to right after a Seager walk in the 8th to cut the Brewers' lead to 5-3. Junis pitched a shutout 8th, and Texas went quietly in the 9th. Nimmo had 3 of the Rangers' 8 hits. Record: 66-70.`
   },
   {
   id: 'aug30',
   date: 'August 30',
-  opp: 'at Milwwukee',
+  opp: 'at Milwaukee',
   score: 'W 7-4',
   recap: `Kumar Rocker (5-10, 4.41) vs. Dustin May (6-8, 4.56). The 1st 4 Brewers hitters reached on a walk and 3 singles resulting in a pair of runs. Rocker lasted only 3 innings, allowing 4 hits and 4 walks with 7 K's. Freeman and Diaz hit 2-out doubles in the 2nd to plate the 1st Ranger run. Duran hit a 2-out, 410-foot solo HR to left in the 3rd. After Seager and Langford led off the 5th with walks, Duran scored them both with a double in the alley to left center. Pederson solo-homered with 2 outs in the 6th. Singles by Nimmo, Burger, and Freeman resulted in 2 more Texas runs in the 7th. Alexander and Macko pitched 3 shutout relief innings. Montgomery allowed a 2-run HR in the 7th to draw Milwaukee to within 7-4. Junis pitched a scoreless 8th, and Latz had a perfect 9th for his 27th save. Record: 67-70.`
   },
