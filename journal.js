@@ -542,7 +542,7 @@ const schedule = [
   id: 'jun22',
   date: 'June 22',
   opp: 'at Miami',
-  score: '',
+  score: 'W 4-3',
   recap: `Tyler Alexander (1-1, 2.97) vs. Tyler Phillips (1-2, 3.10). For the 2nd straight game, Duran used his cannon arm to gun down a runner at home plate on a relay throw from the outfield. Duran also homered 407 feet to CF in the 4th to give the Rangers a 2-0 lead. Alexander opened for Rocker and pitched a clean 1st inning. Rocker was excellent, throwing 76 pitches over 5 innings and allowing 2 runs on 5 hits and no walks, striking out a career-high 9. Rocker had 17 swings-and-misses on his slider. Ahlstrom pitched a clean 7th. Texas scored in the 8th on a double by Nimmo, a walk to Burger, and a clutch double down the 1st base line by Osuna. Diaz added a sac fly to give Texas a 4-2 lead. Junis couldn't get through the 8th when he put 2 runners on with 2 outs. Latz allowed a double to the first hitter he faced to make the score 4-3, but then got out out of a bases loaded jam to end the 8th. Latz pitched a perfect 9th for his 14th save. Nimmo reached base 4 times with 2 singles, a walk, and a double. Record: 38-40.`
   },
   {
@@ -794,7 +794,7 @@ const schedule = [
   id: 'aug4',
   date: 'August 4',
   opp: 'San Francisco',
-  score: '',
+  score: 'W 5-4',
   recap: `MacKenzie Gore (6-9, 4.77) vs. Blade Tidwell (0-0, 3.00). Pederson led off with a walk and Seager hit a 1-out single to move Pederson to 2nd. Nimmo doubled home Pederson and Duran singled home Seager, moving Nimmo to 3rd with 1 out. Carter popped out to 3rd and Diaz flew out to center to end the inning. Nimmo, Lopez, and Seager hit 2-out singles in the 3rd, 4th, and 5th, respectively, but each was stranded. Langford walked to start the 8th and Seager and Nimmo singled to load the bases. Duran doubled to right scoring Langford and Seager. Carter, Lopez, and Cauley failed to advance the runners, killing a potential big inning. Gore pitched 6 shutout innings on 3 hits and 3 walks. Silseth surrendered a 2-run HR in the 7th. Ahlstrom and Gray got 4 consecutive outs to get to the 9th. Latz blew his 3rd save when he faced 6 batters, allowing 2 runs--1 of them unearned--on 2 singles, a walk, and a passed ball. Burger doubled to start the bottom of the 9th. After Langford flew out to right and Seager was intentionally walked, Nimmo struck out for the 2nd out. Duran hit a game-winning flyball deep to right that fell in when the right fielder got turned around and fell down. Duran had 3 hits and 4 RBI's in the walkoff win. Seager and Nimmo had 3 hits each. It was Seager's 1st 3-hit game of the season. Record: 56-58.`
   },
   {
