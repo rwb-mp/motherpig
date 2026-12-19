@@ -35,7 +35,7 @@ a:active {
 body {
   display: flex;
   flex-direction: row;
-  background-image: url('images/seager.jpg');
+  background-image: url('images/seager99.webp');
   background-repeat:no-repeat;
   background-size: cover;
   background-attachment: fixed;
@@ -284,7 +284,7 @@ h1 {
   height: 64px;
   padding-top: 50px;
   /*color: white;*/
-  color: black;
+  color: white;
 }
 
 .animate {
@@ -442,7 +442,7 @@ td {
   margin-bottom: 30px;
   border-bottom: 2px solid #ccc;
   /*color: white;*/
-  color: black;
+  color: white;
 }
 
 .two-week-month, .six-week-month, .mar, .apr, .may, .jun, .jul, .aug, .sep {
